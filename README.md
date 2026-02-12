@@ -72,11 +72,4 @@ This project is designed to run inside **Databricks**:
 2. Ensure CSV files are available in Databricks Volumes
 3. Run the notebook cells sequentially
 
----
 
-## 📎 Resume Value
-This project demonstrates:
-- Real-world data engineering practices
-- Spark & Delta Lake expertise
-- Financial KPI modeling
-- Production-style data pipelines
